@@ -1,0 +1,5 @@
+﻿Factor,Examples,Typical weakness
+Something you know,"Password, PIN, answer to a question","Can be guessed, reused or obtained by a false e-mail"
+Something you have,"Phone with a code application, security key, smart card",Can be lost or stolen
+Something you are,"Fingerprint, face",Cannot be changed if it is copied
+MFA = two factors of different families,Password + code on the phone,An attacker must defeat two different proofs

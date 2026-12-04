@@ -1,0 +1,5 @@
+﻿VM,Role,System (example),Memory,Disk,Network card(s),Address
+FW01,Firewall — the perimeter,OPNsense or pfSense,3 GB,20 GB,"Card 1: NAT mode, the WAN side · Card 2: HARFANG-LAN, the LAN side",WAN: automatic · LAN: 10.10.10.1
+SRV01,Company server — shared folders,Ubuntu Server,2 GB,25 GB,Card 1: HARFANG-LAN,10.10.10.10 · gateway 10.10.10.1
+WS01,Workstation of an employee,Windows 11 (evaluation),4 GB,64 GB,Card 1: HARFANG-LAN,10.10.10.50 · gateway 10.10.10.1
+Total,Three machines,—,9 GB (host: 16 GB),109 GB maximum (the disk files grow as needed),Two virtual networks,Range 10.10.10.0/24

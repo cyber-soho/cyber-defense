@@ -1,0 +1,9 @@
+﻿Item,Detail
+Activity,Sells outdoor equipment in one store in Montréal and in an online shop
+People,"24 employees: owner (Maya Tremblay), accounting (Léa Roy), sales floor, web shop (Karim Haddad), warehouse, customer service"
+IT staff,"One technician, Sam Nguyen — and you, the junior cyber defence technician"
+Internet,One connection and one box from the ISP that does everything
+Servers,One file server (SRV01) and the server of the online shop (WEB01)
+User devices,"16 workstations and laptops, 3 payment terminals, 2 printers"
+Other devices,4 cameras and the access points of the staff Wi-Fi and of the guest Wi-Fi
+Weaknesses today,One single network for everything; one shared administrator password; nobody reads the logs; no tested backup

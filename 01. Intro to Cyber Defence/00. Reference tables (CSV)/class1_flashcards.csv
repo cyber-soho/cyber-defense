@@ -1,0 +1,26 @@
+﻿Lesson,Front,Back
+1,"What does this course teach, in one sentence?","To protect the networks, the computers and the data of an organization against unauthorized access — access that the owner did not approve."
+1,Name the four elements of competency EZ03.,"1. Apply cyber defence techniques (perimeter, zones). 2. Control access to hosts. 3. Control access to networks. 4. Apply cryptographic techniques."
+1,How is the final grade built?,5 quizzes × 4% = 20%. 5 labs × 4% = 20%. Midterm Exam 25%. Final Exam 35%. Passing grade: 60%.
+1,What is special about the Final Exam?,"It is the summative assessment: a student who does not pass it does not pass the course, whatever the total."
+1,What is the Integrative Project?,The five connected labs. In all of them you defend the same fictional company network — Harfang Outfitters inc. — from the perimeter down to the data.
+2,"What do the letters C, I and A stand for?","Confidentiality, Integrity, Availability — the three properties of information that cyber defence protects."
+2,Define confidentiality in one sentence.,"Information is read only by the people, programs and devices that are authorized to read it."
+2,Define integrity in one sentence.,"Information and systems are complete and correct, and they change only in an authorized way."
+2,Define availability in one sentence.,Authorized people can use the systems and the data at the moment they need them.
+2,What is a security control? Give two examples.,"A measure that reduces a risk — for example a firewall rule, a backup, a password rule, a locked door. Also called safeguard or countermeasure."
+3,What is defence in depth?,"Several independent controls placed one after the other between the attacker and the asset, so that when one control fails, the next one still protects."
+3,"Name the five technical layers, from the outside to the inside.","Perimeter, internal network, host, application, data. Around them: physical security, and people and policies."
+3,What is a single point of failure?,A component whose failure alone stops or exposes the whole system — for example one box that is the only protection of a network.
+3,"Preventive, detective, corrective: give one example of each.",Preventive: a firewall rule or a permission. Detective: a log or an intrusion detection system. Corrective: a backup that is restored.
+3,Why must the controls be independent?,Because controls that fail for the same reason fail together. Two firewalls with the same model and the same password count as one.
+4,What do the letters I-A-A-A stand for?,"Identification, Authentication, Authorization, Accountability — the four steps of every access request, in this order."
+4,What is the difference between identification and authentication?,"Identification: the subject states an identity (user name). Authentication: the subject proves it (password, code, fingerprint)."
+4,Name the three authentication factors.,"Something you know (password, PIN), something you have (phone, security key, card), something you are (fingerprint, face)."
+4,What is the principle of least privilege?,"Each subject receives only the permissions that its work requires, and nothing more."
+4,What does accountability require?,"A record of every action with the identity of the subject (logs, audit trail), unique accounts — no shared account — and a correct clock."
+5,What is a hypervisor?,The program that creates and runs virtual machines. Type 1 runs directly on the hardware; type 2 runs as an application on an operating system (VirtualBox on a laptop).
+5,What is the difference between the host and the guest?,The host is the physical computer on which the virtual machines run. The guest is the operating system installed inside a virtual machine.
+5,"Which network mode keeps the lab isolated, and why?","The internal network: machines with the same network name reach each other and nothing else — not the host, not the Internet."
+5,Why does FW01 have two network cards?,"One card on the outside (NAT, the WAN side) and one on the inside (HARFANG-LAN, the LAN side), so that all the traffic between the inside machines and the Internet goes through the firewall."
+5,"What is a snapshot, and when do you take one?",A saved state of a virtual machine to which you can return. Take one when the installation is clean and before every change that could break the machine.

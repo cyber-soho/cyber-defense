@@ -1,0 +1,5 @@
+﻿Step,Question it answers,"Example (Léa Roy, Monday 8:42)",If the step is missing
+1. Identification,Who do you say you are?,She types the user name lroy,Actions cannot be linked to a person
+2. Authentication,Can you prove it?,She types her password and the code from her phone,Anybody can use any identity
+3. Authorization,What may you do?,The server checks that the group Accounting may read Payroll,Every user can do everything
+4. Accountability,"What did you do, and when?",The server writes: 08:42 lroy read Payroll ALLOWED,Nobody can reconstruct what happened

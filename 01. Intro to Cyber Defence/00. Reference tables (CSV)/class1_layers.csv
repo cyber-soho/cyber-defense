@@ -1,0 +1,8 @@
+﻿Layer,What it protects,Example controls,Classes,Lab
+People and policies,The decisions of the employees,"Rules, awareness training, written procedures",All,All
+Physical security,Access to the equipment,"Locked server room, badge, camera",—,—
+1. Perimeter,The limit between the company network and the Internet,"Firewall, default deny, NAT, VPN gateway","2, 3, 5",Labs 1 and 2
+2. Internal network,The movement between zones,"Segmentation, rules between zones, IDS/IPS","4, 12 to 14",Lab 4
+3. Host,Each server and workstation,"Hardening, updates, host firewall, anti-malware",6 to 9,Lab 3
+4. Application,Each program and service,"Login, permissions per user and group, secure settings","6, 12",Labs 3 and 4
+5. Data,The information itself,"Permissions, encryption, backups, hashes",15 to 17,Lab 5

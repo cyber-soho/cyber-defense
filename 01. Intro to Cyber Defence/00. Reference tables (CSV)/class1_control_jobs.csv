@@ -1,0 +1,4 @@
+﻿Type of control,What it does,Examples
+Preventive,Stops an action before it happens,"Firewall rule, lock, permission, MFA"
+Detective,Reveals that something happened,"Log, alarm, intrusion detection system, camera"
+Corrective,Repairs the damage after an event,"Restored backup, reinstalled machine, disabled account"

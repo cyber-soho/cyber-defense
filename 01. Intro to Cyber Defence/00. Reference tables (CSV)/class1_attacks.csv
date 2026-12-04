@@ -1,0 +1,6 @@
+﻿#,Attack,Where it enters,Layer that stops it,Control that stops it,With one firewall only
+1,An automatic scan from the Internet looks for an open remote-desktop service,Perimeter,Perimeter,Firewall: unsolicited connections from the Internet are blocked,Stopped
+2,A phishing e-mail carries a malicious attachment; an employee opens it,Perimeter (e-mail is permitted traffic),Host,Anti-malware software blocks the attachment; the user has no administrator rights,Reaches the data
+3,The infected laptop of a visitor connects to the guest Wi-Fi,Internal network (already inside the perimeter),Internal network,Segmentation: the guest zone cannot reach the server zone,Reaches the data
+4,A sales employee tries to open the payroll folder,Application (a legitimate user on a legitimate workstation),Application,Permissions: the Sales group has no access to Payroll,Reaches the data
+5,A laptop with customer files is stolen from a car,Data (the thief holds the device),Data,Disk encryption: the files cannot be read,Reaches the data

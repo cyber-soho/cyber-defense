@@ -1,0 +1,6 @@
+﻿Asset,Confidentiality,Integrity,Availability,Why
+Payroll and HR files,High,High,Medium,Personal information; salaries must be exact; needed on pay day
+Customer records and orders,High,High,Medium,Personal information protected by law; a wrong address loses a delivery
+Public price list,Low,High,Medium,Published — but a wrong price costs money
+Online shop (WEB01),Low,High,High,Public pages; sales stop when the shop is down
+Point-of-sale system,Medium,High,High,The store cannot sell when it stops

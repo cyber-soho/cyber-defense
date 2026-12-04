@@ -1,0 +1,5 @@
+﻿Mode,VM reaches the Internet?,VM reaches other VMs?,Host reaches the VM?,Use in our lab
+NAT,"Yes, through the host",No,No (only with port forwarding),Outside card of FW01 — plays the role of the Internet connection
+Internal network,No,"Yes, with the same network name",No,"HARFANG-LAN — inside card of FW01, SRV01, WS01"
+Host-only,No,Yes,Yes,Not used at the start
+Bridged,"Yes, through the real network",Yes,Yes,Avoided: it places lab machines on a real network

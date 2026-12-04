@@ -1,0 +1,4 @@
+﻿Property,Meaning,Typical failure,Typical controls,Where in the course
+Confidentiality,Read only by those who are authorized,File sent to the wrong person; stolen laptop; shared password; one network for everybody,"Permissions, encryption, strong authentication, zones","Classes 4, 6, 12, 15 to 17"
+Integrity,"Complete, correct, changed only in an authorized way",Price changed without approval; failed update; honest mistake,"Modify permissions, logs, hashes, backups","Classes 6, 9, 15"
+Availability,Usable by authorized people when needed,Ransomware; failed disk; power cut; flood of requests,"Tested backups, redundancy, updates, monitoring, UPS","Classes 5, 8"

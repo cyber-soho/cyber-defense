@@ -1,0 +1,5 @@
+﻿When,What,Prepare
+"Tonight, after the break","Practice: setting up the virtual lab (FW01, SRV01, WS01)",The hypervisor installed; 60 GB of free disk
+"Fri, Dec 4 — Class 2","The Network Perimeter: router, firewall, DMZ, VPN gateway, proxy; first configuration of FW01",Snapshots of the three clean machines
+"Sat, Dec 5 — Class 3",Firewall Rules and Zone Design — Lab 1 (4%),The lab sheet is given separately
+"Mon, Dec 7 — Class 4",Quiz 1 (4%) — covers Classes 1 to 3,The flash-cards and the formative quiz of this module

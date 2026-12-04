@@ -1,0 +1,6 @@
+﻿Step,Part of the network,What changes,"Lab (weight, date)",Evidence the owner can see
+1,The whole network,Every device is listed; the perimeter and the zones are drawn,"Lab 1 (4%, Dec 5)",An inventory and a network diagram
+2,The perimeter,"A firewall with zones, rules, logging and a backup of its configuration","Lab 2 (4%, Dec 10)","The rule table, an extract of the log, the backup file"
+3,The server and a workstation,"Unneeded services removed, updates installed, secure settings applied","Lab 3 (4%, Dec 14)","A hardening checklist, before and after"
+4,The traffic between zones,"Rules between zones, intrusion detection, validation tests","Lab 4 (4%, Jan 8)",The results of the tests and the alerts
+5,The stored and transmitted data,"Encryption of disks and files, a TLS certificate for the web service","Lab 5 (4%, Jan 14)",The encryption status and the certificate check

@@ -1,0 +1,7 @@
+﻿#,Event,Read without authorization?,Changed without authorization?,Impossible to use?,Property,One control
+1,The payroll spreadsheet is sent by mistake to all 24 employees,Yes,No,No,C,Permissions on the folder; a check of the recipients before sending
+2,A price in the online shop changes from $249.99 to $24.99; no manager approved it,No,Yes,No,I,Only the web shop group may modify prices; every change is logged
+3,"After a failed update, the file server SRV01 is down for six hours on Saturday",No,No,Yes,A,A snapshot or backup before updates; a tested restore
+4,A laptop is stolen from a car; its disk is not encrypted and holds customer files and the only copy of the inventory count,Yes,No,Yes,C + A,Disk encryption; a backup on the server
+5,"The account of a former employee, never disabled, is used to read customer orders and to change a delivery address",Yes,Yes,No,C + I,Accounts are disabled on the last day of work
+6,A power cut stops the payment terminals for 40 minutes; nothing is read or changed,No,No,Yes,A,A UPS for the network equipment and the terminals

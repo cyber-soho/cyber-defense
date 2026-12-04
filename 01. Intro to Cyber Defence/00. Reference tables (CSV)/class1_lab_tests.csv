@@ -1,0 +1,6 @@
+﻿#,From,To,Expected result,Why
+1,WS01,FW01 (10.10.10.1),Answer,Same internal network
+2,WS01,SRV01 (10.10.10.10),Answer,Same internal network
+3,SRV01,A website on the Internet,Answer,"SRV01 sends to its default gateway FW01, which forwards through its NAT card"
+4,The host (your computer),SRV01 (10.10.10.10),No answer,The host is not part of the internal network: the lab is isolated
+5,The Internet,SRV01,No answer,FW01 blocks the connections that start from the WAN side

@@ -1,0 +1,7 @@
+﻿Family of tools,Example,What you use it for,First used
+Hypervisor,Oracle VirtualBox (free); VMware Workstation or Microsoft Hyper-V are equivalent,Runs the virtual machines of the lab on your computer,Class 1
+Firewall system,OPNsense or pfSense (open source),FW01: filters the traffic between the zones and the Internet,Class 2
+Server operating system,Ubuntu Server (Linux),SRV01: the company server with the shared folders,Class 1
+Workstation operating system,Windows 11 (90-day evaluation edition),WS01: the workstation of an employee,Class 1
+Security tools,"Intrusion detection system, vulnerability scanner, encryption tools","Detecting attacks, checking configurations, protecting data",Classes 5 to 17
+Reading,"BAnQ account: O'Reilly books, LinkedIn Learning",Recommended reading of the course outline,Week 1

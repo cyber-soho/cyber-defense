@@ -1,0 +1,5 @@
+﻿Element,What you learn to do,Classes,Lab
+1. Apply cyber defence techniques,"Identify the perimeter, protect it, divide the network into zones, configure active defence and redundancy",1 to 5,Labs 1 and 2
+2. Control access to hosts,"Identify each host, manage identities and permissions, configure the host firewall, harden, validate",6 to 9,Lab 3
+3. Control access to networks,"Decide the access to each zone, configure the network firewall, install intrusion detection and prevention, secure wired and wireless networks, validate",12 to 14,Lab 4
+4. Apply cryptographic techniques,"Use encryption, hashing and certificates to protect stored and transmitted data",15 to 17,Lab 5

@@ -1,0 +1,21 @@
+﻿Class,Date,Time,Topic,Graded item
+1,"Thu, Dec 3, 2026",6:00–10:30 pm,Introduction to Cyber Defence,—
+2,"Fri, Dec 4",6:00–10:30 pm,The Network Perimeter,—
+3,"Sat, Dec 5",2:00–7:00 pm,Firewall Rules and Zone Design,Lab 1 (4%)
+4,"Mon, Dec 7",6:00–10:30 pm,Network Segmentation in Practice,Quiz 1 (4%) — Classes 1 to 3
+5,"Thu, Dec 10",5:30–10:30 pm,Active Defence and Redundancy on the Perimeter,Lab 2 (4%)
+6,"Fri, Dec 11",6:00–10:30 pm,"Hosts, Digital Identities and Permissions",—
+7,"Sat, Dec 12",2:00–7:00 pm,Host Firewalls and Role-Based Controls,Quiz 2 (4%) — Classes 1 to 6
+8,"Mon, Dec 14",6:00–10:30 pm,System Hardening,Lab 3 (4%)
+9,"Thu, Dec 17",5:30–10:30 pm,Validating Host Access Controls,Quiz 3 (4%) — Classes 1 to 8
+10,"Fri, Dec 18",6:00–10:30 pm,Midterm Exam Review and Questions,—
+11,"Sat, Dec 19",2:00–7:00 pm,"MIDTERM EXAM — in class, on campus",25% — Classes 1 to 9
+—,"Dec 20, 2026 – Jan 3, 2027",—,Holiday break — no classes,—
+12,"Mon, Jan 4, 2027",6:00–10:30 pm,Controlling Access to Networks,—
+13,"Thu, Jan 7",5:30–10:30 pm,Network Firewall and Intrusion Detection/Prevention,Quiz 4 (4%) — Classes 1 to 12
+14,"Fri, Jan 8",6:00–10:30 pm,Securing Wired and Wireless Networks; Validation,Lab 4 (4%)
+15,"Sat, Jan 9",2:00–7:00 pm,Cryptography Basics and Main Cryptosystems,—
+16,"Mon, Jan 11",6:00–10:30 pm,Attacks on Cryptosystems and Choosing the Right One,Quiz 5 (4%) — Classes 1 to 15
+17,"Thu, Jan 14",5:30–10:30 pm,Securing Stored and Transmitted Data,Lab 5 (4%)
+18,"Fri, Jan 15",6:00–10:30 pm,Final Exam Review and Questions,—
+19,"Sat, Jan 16",2:00–7:00 pm,"FINAL EXAM — in class, on campus",35% — Classes 1 to 17

@@ -1,0 +1,7 @@
+﻿#,Who asks,For what,Ends at step,Decision,Log line of the server
+1,"lroy (Léa Roy, Accounting) — correct password and correct phone code",Read the Payroll folder,4 — all steps passed,Allowed,08:42 lroy read Payroll ALLOWED
+2,"nbouchard (Noah Bouchard, Sales) — logged in correctly",Modify the Price list,3 — authorization,"Refused: Sales may read the price list, not modify it",08:44 nbouchard modify PriceList DENIED (authorization)
+3,mtrembly — a user name that does not exist (a typing error),Read Shared documents,1 — identification,Refused: unknown account,08:45 mtrembly read Shared DENIED (unknown account)
+4,"khaddad (Karim Haddad, Web shop) — wrong password",Modify the Price list,2 — authentication,Refused: the proof is wrong,08:47 khaddad modify PriceList DENIED (password)
+5,"lroy — correct password, but no phone code (someone else has her password)",Read the Payroll folder,2 — authentication,Refused: the second factor is missing,08:49 lroy read Payroll DENIED (second factor)
+6,admin — the shared account of the IT staff,Modify the Firewall configuration,4 — all steps passed,Allowed — with a warning,"08:51 admin modify FirewallConfig ALLOWED (WARNING: shared account, person unknown)"
